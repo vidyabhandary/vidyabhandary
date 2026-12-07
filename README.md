@@ -22,7 +22,7 @@ More on [vidyabhandary.github.io](https://vidyabhandary.github.io)
 
 <!-- tilentries starts -->
 
-* [Circuit breakers for LLM providers](https://github.com/vidyabhandary/til/blob/master/sys/Circuit breakers.md)
+* [Circuit breakers for LLM providers](https://github.com/vidyabhandary/til/blob/master/sys/CircuitBreakers.md)
 * [Experience Replay](https://github.com/vidyabhandary/til/blob/master/genai/CatastrophicForgetting.md)
 * [PII Minimization](https://github.com/vidyabhandary/til/blob/master/genai/PIIMinimization.md)
 <!-- tilentries ends -->
