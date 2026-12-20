@@ -9,9 +9,9 @@ More on [vidyabhandary.github.io](https://vidyabhandary.github.io)
 ### On my blog
 
 <!-- blog starts -->
+* [Games Agents Play](https://vidyabhandary.github.io/blog/llms,/ai,/security,/games/2026/12/19/GamesAgentsPlay.html)
 * [XCPE Botnet Attack](https://vidyabhandary.github.io/blog/llms,/ai,/security/2026/11/03/HardwareSupplyChainThreat.html)
 * [LiteLLM Attack](https://vidyabhandary.github.io/blog/llms,/ai,/security/2026/10/27/LiteLLMAtttack.html)
-* [Large-scale online deanonymization with LLMs](https://vidyabhandary.github.io/blog/llms,/ai,/distributed/systems,/agenticai,/governance,/responsibleai,/ethics,/privacy/2026/10/15/Deanonymization.html)
 <!-- blog ends -->
   More on [vidyabhandary.github.io/blog](https://vidyabhandary.github.io/blog/)
   </tr>
